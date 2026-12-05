@@ -35,7 +35,7 @@ My work brings together **machine learning, genomics, microbiome research and cl
 
 🔬 ASM Future Leaders Mentorship Fellowship
 
-🎓 Gold Medalist — M.Sc. Biotechnology
+🎓 Gold Medalist - M.Sc. Biotechnology
 
 ### 🌿 Beyond Research
 
