@@ -12,10 +12,10 @@ My work brings together **machine learning, genomics, microbiome research and cl
 
 ### 🔬 What I am currently exploring:
 
-- 🧬 **Computational Genomics** — Machine-learning approaches to understand antimicrobial resistance.
-- 🦠 **Microbial Informatics** — Computational methods for analyzing complex microbial communities.
-- 🤖 **Biomedical AI** — Reliable and interpretable machine learning for biological and clinical data.
-- 🔗 **Clinical Informatics** — Connecting biomedical information across healthcare systems.
+- 🧬 **Computational Genomics** - Machine-learning approaches to understand antimicrobial resistance.
+- 🦠 **Microbial Informatics** - Computational methods for analyzing complex microbial communities.
+- 🤖 **Biomedical AI** - Reliable and interpretable machine learning for biological and clinical data.
+- 🔗 **Clinical Informatics** - Connecting biomedical information across healthcare systems.
 
 ### 🛠️ Tools & Technologies
 
